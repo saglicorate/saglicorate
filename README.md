@@ -17,7 +17,7 @@ Desenvolvo sistemas com visão técnica e contábil. Sou bacharel em Ciências C
 
 Plataforma de telemedicina que reúne fila de atendimento, consulta por chat e vídeo, documentos digitais, área do médico e painel administrativo. Participo como sócio e desenvolvedor.
 
-`C#` `.NET` `Angular`
+`C#` `.NET` `Angular` `TypeScript` `Python`
 
 ### Controle de estoque · código privado
 
