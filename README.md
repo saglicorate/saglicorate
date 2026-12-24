@@ -1,54 +1,46 @@
-# Natã Caminha
+<h1 align="center">Olá, eu sou Natã Caminha 👋</h1>
 
-**Desenvolvedor full stack em Fortaleza, Ceará**
+<p align="center">
+  <em>Desenvolvedor full stack • Bacharel em Ciências Contábeis • Fortaleza, Ceará</em>
+</p>
 
-Desenvolvo sistemas com visão técnica e contábil. Sou bacharel em Ciências Contábeis e trabalho com APIs, integrações fiscais, automação de processos e inteligência artificial aplicada a sistemas de gestão.
+<p align="center">
+  <img src="assets/animacao.svg" width="400" alt="Animação de blocos: um gráfico de barras que se transforma no símbolo de código" />
+</p>
 
-## Sobre mim
+---
 
-- 3 anos em tecnologia e programação, atuando como full stack nos últimos meses na empresa atual.
-- Bacharel em Ciências Contábeis pela UFC, cursando o último semestre do Tecnólogo em Análise e Desenvolvimento de Sistemas.
-- Experiência nas áreas fiscal, contábil, de controladoria e de orçamento.
-- Experiência com os setores de saúde, industrial e governamental.
+<p align="center">
+  Desenvolvo sistemas com visão técnica e contábil: APIs, integrações fiscais,
+  automação de processos e inteligência artificial aplicada a sistemas de gestão.
+</p>
 
-## Projetos
+<p align="center">
+  <a href="https://www.linkedin.com/in/nat%C3%A3-caminha/"><img src="assets/linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/natanmm_/"><img src="assets/instagram.svg" height="40" alt="Instagram" /></a>
+  <a href="mailto:natancaminha11@gmail.com"><img src="assets/email.svg" height="40" alt="E-mail" /></a>
+</p>
 
-### Cheguei Consulta · em desenvolvimento
+---
 
-Plataforma de telemedicina que reúne fila de atendimento, consulta por chat e vídeo, documentos digitais, área do médico e painel administrativo. Participo como sócio e desenvolvedor.
+### 🧠 Sobre mim
 
-`C#` `.NET` `Angular` `TypeScript` `Python`
+- 💻 3 anos em tecnologia e programação, atuando como full stack nos últimos meses na empresa atual
+- 🎓 Bacharel em Ciências Contábeis pela UFC, no último semestre de Análise e Desenvolvimento de Sistemas
+- 📊 Experiência nas áreas fiscal, contábil, de controladoria e de orçamento
+- 🏥 Experiência com os setores de saúde, industrial e governamental
 
-### Controle de estoque · código privado
+### 🚀 Projetos
 
-Gestão de estoque com entrada pelo XML da NF-e, saída por lote e painel de itens críticos e produtos sem giro.
+- **Cheguei Consulta** (em desenvolvimento): plataforma de telemedicina em que participo como sócio e desenvolvedor. C#, .NET, Angular, TypeScript e Python
+- **Controle de estoque** (código privado): entrada pelo XML da NF-e, saída por lote e painel de itens críticos. Angular, Python, FastAPI e PostgreSQL
+- **CRM de vendas** (código privado): clientes, pedidos, estoque e resultado financeiro. React, JavaScript e Node.js
+- **[Mercadinho CEA](https://github.com/saglicorate/mercadinho-cea-mvp)** (código aberto): projeto acadêmico de estoque, validade e vendas a prazo. Python, Flask e SQLite
 
-`Angular` `Python` `FastAPI` `PostgreSQL`
+### 🛠️ Tecnologias
 
-### CRM de vendas · código privado
+`C#` `.NET` `Python` `FastAPI` `Oracle PL/SQL` `PostgreSQL` `React` `TypeScript` `Angular` `n8n` `RAG` `MCP`
 
-Clientes, pedidos, estoque e resultado financeiro em um único sistema, com painel de receita, custo, lucro e caixa.
-
-`React` `JavaScript` `Node.js`
-
-### [Mercadinho CEA](https://github.com/saglicorate/mercadinho-cea-mvp) · código aberto
-
-Projeto acadêmico para pequenos comércios: estoque, validade e vendas a prazo, com testes automatizados e integração contínua.
-
-`Python` `Flask` `SQLite`
-
-## Tecnologias
-
-| Área | Ferramentas |
-| --- | --- |
-| Backend e APIs | C#, .NET, Python, FastAPI |
-| Banco de dados | Oracle PL/SQL, PostgreSQL |
-| Frontend | React, TypeScript, Angular |
-| Automação | n8n, Python |
-| IA aplicada | RAG, embeddings, busca semântica, agentes, MCP, evals |
-
-## Contato
-
-- E-mail: [natancaminha11@gmail.com](mailto:natancaminha11@gmail.com)
-- LinkedIn: [natã-caminha](https://www.linkedin.com/in/nat%C3%A3-caminha/)
-- Instagram: [@natanmm_](https://www.instagram.com/natanmm_/)
+<p align="center">
+  <em>Do número ao código.</em>
+</p>
