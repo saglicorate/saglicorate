@@ -1,167 +1,54 @@
-# 👩🏻‍💻 Natã Caminha
+# Natã Caminha
 
-**`Desenvolvedor Back-end`**
+**Desenvolvedor full stack em Fortaleza, Ceará**
 
-Olá! Bem-vindo ao meu perfil no GitHub 👋
+Desenvolvo sistemas com visão técnica e contábil. Sou bacharel em Ciências Contábeis e trabalho com APIs, integrações fiscais, automação de processos e inteligência artificial aplicada a sistemas de gestão.
 
-Sou um desenvolvedor júnior apaixonado por tecnologia, inovação e soluções criativas. Tenho interesse em desenvolvimento backend, automações e cybersecurity, e meu objetivo é adquirir experiência prática enquanto contribuo com projetos inovadores.
+## Sobre mim
 
-Sobre mim
+- 3 anos em tecnologia e programação, atuando como full stack nos últimos meses na empresa atual.
+- Bacharel em Ciências Contábeis pela UFC, cursando o último semestre do Tecnólogo em Análise e Desenvolvimento de Sistemas.
+- Experiência nas áreas fiscal, contábil, de controladoria e de orçamento.
+- Experiência com os setores de saúde, industrial e governamental.
 
-💼 Buscando oportunidades para iniciar minha carreira em desenvolvimento de software.
+## Projetos
 
-🎓 Graduado em Ciências Contábeis e cursando ADS.
+### Cheguei Consulta · em desenvolvimento
 
-🔍 Áreas de interesse: Desenvolvimento Backend, Automação de Processos e Cybersecurity.
+Plataforma de telemedicina que reúne fila de atendimento, consulta por chat e vídeo, documentos digitais, área do médico e painel administrativo. Participo como sócio e desenvolvedor.
 
-🌱 Atualmente, estou aprendendo, Python, Node.js, e Docker.
+`C#` `.NET` `Angular` `TypeScript` `Python`
 
-💡 Sempre disposto a colaborar em projetos open-source e participar de hackathons para aprimorar minhas habilidades.
+### Controle de estoque · código privado
 
-Contato
+Gestão de estoque com entrada pelo XML da NF-e, saída por lote e painel de itens críticos e produtos sem giro.
 
-Sinta-se à vontade para entrar em contato:
+`Angular` `Python` `FastAPI` `PostgreSQL`
 
-Email: natancaminha11@gmail.com
+### CRM de vendas · código privado
 
-LinkedIn: linkedin.com/in/natã-caminha/
+Clientes, pedidos, estoque e resultado financeiro em um único sistema, com painel de receita, custo, lucro e caixa.
 
-Obrigado por visitar meu perfil!
+`React` `JavaScript` `Node.js`
 
+### [Mercadinho CEA](https://github.com/saglicorate/mercadinho-cea-mvp) · código aberto
 
-### 🤖 Linguagens e Tecnologias
+Projeto acadêmico para pequenos comércios: estoque, validade e vendas a prazo, com testes automatizados e integração contínua.
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Django" 
-    title="Django"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" 
-/>
-<img 
-    align="left" 
-    alt="Node.js" 
-    title="Node.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="MongoDB" 
-    title="MongoDB"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Docker" 
-    title="Docker"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Linux" 
-    title="Linux"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PostgreSQL" 
-    title="PostgreSQL"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Redis" 
-    title="Redis"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" 
-/>
-<br/>
-<br/>
+`Python` `Flask` `SQLite`
 
-### 📊 Estatísticas
+## Tecnologias
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Saglicorate&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+| Área | Ferramentas |
+| --- | --- |
+| Backend e APIs | C#, .NET, Python, FastAPI |
+| Banco de dados | Oracle PL/SQL, PostgreSQL |
+| Frontend | React, TypeScript, Angular |
+| Automação | n8n, Python |
+| IA aplicada | RAG, embeddings, busca semântica, agentes, MCP, evals |
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=saglicorate&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+## Contato
 
-</p>
+- E-mail: [natancaminha11@gmail.com](mailto:natancaminha11@gmail.com)
+- LinkedIn: [natã-caminha](https://www.linkedin.com/in/nat%C3%A3-caminha/)
+- Instagram: [@natanmm_](https://www.instagram.com/natanmm_/)
